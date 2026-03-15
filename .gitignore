@@ -1,1 +1,12 @@
-.env
+# Ignore python virtual env
+.env/
+__pycache__/
+.ropeproject
+
+# Ignore data (biar repo tetap ringan)
+data/
+logs/
+
+# Ignore SQLite local files
+*.db
+*.db-journal

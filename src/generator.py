@@ -1,6 +1,6 @@
 import random as rd
 from faker import Faker
-from models import User, Transaction
+from src.models import User, Transaction
 
 fake = Faker()
 

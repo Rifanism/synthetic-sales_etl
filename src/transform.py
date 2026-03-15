@@ -22,6 +22,7 @@ def transform():
         df_user = df_user.rename({"id": "user_id"})
         df_transaction = df_transaction.rename({"id": "transaction_id"})
         
+        '''Transform user and transaction data'''
         df_user = df_user.with_columns([
             pl.col('signup_date').str.to_datetime(),
             (pl.col('address').str.split(', ')).list.get(1).alias('city')
@@ -31,6 +32,7 @@ def transform():
             (pl.col('quantity') * pl.col('price')).alias('total_amount')
         ])
         
+        '''Fact & summary tables'''
         df_fact_sales = df_transaction.join(
             df_user.select(["user_id", "name", "email", "city"]),
             on="user_id",

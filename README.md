@@ -20,7 +20,6 @@ A lightweight and high-performance Data Engineering mini-project that simulates 
 - Data Generation: Faker
 - Data Validation: Pydantic v2
 - Data Processing: Polars
-- Columnar Storage: Apache Parquet
 - Storage: Apache Parquet
 - Database: SQLite
 

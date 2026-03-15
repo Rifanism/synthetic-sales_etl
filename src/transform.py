@@ -54,5 +54,7 @@ def transform():
         df_user_summary.write_parquet('data/processed/user_summary.parquet')
         df_city_summary.write_parquet('data/processed/city_summary.parquet')
         
+        logging.info("Transform completed successfully")
+        
     except Exception as e:
         logging.error(f"Error in transform: {e}")

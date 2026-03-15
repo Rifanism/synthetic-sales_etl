@@ -3,7 +3,7 @@ import os
 import logging
 from datetime import datetime
 
-os.makedirs('data/proc', exist_ok=True)
+os.makedirs('data/processed', exist_ok=True)
 os.makedirs('logs', exist_ok=True)
 logging.basicConfig(
     filename=f'logs/transform_{datetime.now().strftime("%Y%m%d")}.log',
@@ -58,3 +58,6 @@ def transform():
         
     except Exception as e:
         logging.error(f"Error in transform: {e}")
+
+if __name__ == "__main__":
+    transform()

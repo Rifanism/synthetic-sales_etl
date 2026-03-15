@@ -1,4 +1,4 @@
-# 🚀 Simple Sales ETL Pipeline (No-Pandas Edition)
+# 🚀 Simple Sales ETL Pipeline
 
 A lightweight and high-performance Data Engineering mini-project that simulates an e-commerce data flow. This project leverages Python, Faker, and Pydantic for data generation and validation, and Polars for lightning-fast data processing.
 

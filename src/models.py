@@ -1,17 +1,17 @@
 from pydantic import BaseModel, Field, EmailStr
-from uuid import UUID, uuid4
+from uuid import uuid4
 from datetime import datetime
 
 class User(BaseModel):
-    id: UUID = Field(default_factory=uuid4)
+    id: str = Field(default_factory=lambda: str(uuid4()))
     name: str
     email: EmailStr
     address: str
     signup_date: datetime
 
 class Transaction(BaseModel):
-    id: UUID = Field(default_factory=uuid4)
-    user_id: UUID
+    id: str = Field(default_factory=lambda: str(uuid4()))
+    user_id: str
     product: str
     quantity: int = Field(gt=0)
     price: float = Field(gt=0.0)

@@ -20,8 +20,11 @@ def pipeline():
         users = generate_users(100)
         transactions = generate_transactions(users, 500)
         
-        pl.DataFrame(users).write_parquet('data/raw/users.parquet')
-        pl.DataFrame(transactions).write_parquet('data/raw/transactions.parquet')
+        df_users = pl.DataFrame(users)
+        df_transactions = pl.DataFrame(transactions)
+        
+        df_users.write_parquet('data/raw/users.parquet')
+        df_transactions.write_parquet('data/raw/transactions.parquet')
         
         logging.info('Extraction completed successfully')
         
